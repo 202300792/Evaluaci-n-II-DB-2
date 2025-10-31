@@ -1,0 +1,14 @@
+# Verificar sesión
+GET sesion:juan_perez
+
+# Ver favoritos
+SMEMBERS favoritos:juan_perez
+
+# Ver recomendación
+GET recomendacion:juan_perez
+
+# Ver todos los favoritos
+KEYS favoritos:*
+
+# Ver todas las claves existentes
+KEYS *

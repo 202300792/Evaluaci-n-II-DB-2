@@ -1,0 +1,18 @@
+# ===============================================
+# REDIS - CONNECTU (Datos Temporales)
+# ===============================================
+
+# Sesiones de usuarios
+SET sesion:juan_perez "activo"
+SET sesion:maria_lopez "inactivo"
+SET sesion:ana_torres "activo"
+
+# Cursos favoritos
+SADD favoritos:juan_perez "Bases de Datos II" "Programación Avanzada"
+SADD favoritos:maria_lopez "Diseño Digital"
+SADD favoritos:ana_torres "Matemática Discreta"
+
+# Recomendaciones temporales (expiran en 5 minutos)
+SETEX recomendacion:juan_perez 300 "Únete al Grupo BD Avanzadas"
+SETEX recomendacion:maria_lopez 300 "Revisa el Club de Programación"
+SETEX recomendacion:ana_torres 300 "Explora el Grupo Matemática Discreta"
